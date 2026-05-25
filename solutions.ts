@@ -10,11 +10,7 @@ function filterEvenNumbers(value: number[]): number[]{
     return evenValues;
 }
 
-filterEvenNumbers([4,5,6,7,8,9,12])
-
-// const result = filterEvenNumbers([4,5,6,7,8,9,12])
-// console.log('Output: ',result);
-
+filterEvenNumbers([1, 2, 3, 4, 5, 6])
 
 // ---- problem-2 ----
 function reverseString(input: string){
@@ -24,11 +20,7 @@ function reverseString(input: string){
     
 }
 
-reverseString('software')
-
-// const output = reverseString('software')
-// console.log('Output: ', output);
-
+reverseString("typescript")
 
 // ---- problem -3 ----
 type StringOrNumber = string | number
@@ -41,12 +33,9 @@ function checkType(value: StringOrNumber):string{
     }
 }
 
-checkType('Development')
-checkType(852)
+checkType("Hello")
+checkType(42)
 
-// const result1 = checkType('Development')
-// const result2 = checkType(852)
-// console.log('Result1:',result1,  'Result2:',result2);
 
 
 //  ---- problem-4 ----
@@ -61,11 +50,8 @@ return param[key];
 
 }
 
-const user = {id:1, name: 'Sumaiya Khondoker', age: 21}
-getProperty (user, 'name')
-
-// const result = getProperty (user, 'name')
-// console.log('Result:',result);
+const user = {id:1, name: "John Doe", age: 21}
+getProperty (user, "name")
 
 
 // ---- problem-5 ----
@@ -91,14 +77,8 @@ function toggleReadStatus(book: Book): TypeOfReturn {
 
 }
 
-const bookInfo = {title: "Habluder Janya Programming" , author: "Jhankar Mahbub", publishedYear: 2016 }
-toggleReadStatus(bookInfo)   
-
-// const output = toggleReadStatus(bookInfo)   
-// console.log('Output: ', output);
-
-
-
+const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 }
+toggleReadStatus(myBook)
 
 
 // ---- problem-6 ----
@@ -123,11 +103,8 @@ class Student  extends Person{
     }
 }
 
-const student = new Student("Nabila", 20, "A")
+const student = new Student("Alice", 20, "A")
 student.getDetails();
-// console.log(student.getDetails());
-
-
 
 //  ---- problem-7 ----
 function getIntersection(param1: number[], param2: number[]){
@@ -139,5 +116,6 @@ function getIntersection(param1: number[], param2: number[]){
     return result;
 }
 
-getIntersection([11, 12, 13, 14, 15], [13, 14, 15, 16, 17])
-// console.log('Output: ', getIntersection([11, 12, 13, 14, 15], [13, 14, 15, 16, 17]));
+getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7])
+
+
